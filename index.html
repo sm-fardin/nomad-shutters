@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nomad Shutters — Photography by SM Fardin</title>
+<meta name="description" content="Nomad Shutters — photography by SM Fardin, Dhaka, Bangladesh. Portraits and places, and photos from the NASA Space Apps Challenge Bangladesh 2024.">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3e3a34">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Nomad Shutters</p>
+    <h1>Photography by SM Fardin</h1>
+    <p class="lede">Portraits and places, from Dhaka and beyond. The photos below are from my work at the NASA Space Apps Challenge Bangladesh 2024 — the full photography page is on Instagram.</p>
+    <p class="links">
+      <a href="https://www.instagram.com/nomadshutters_me">Instagram — @nomadshutters_me</a>
+      <a href="https://fardin6490.github.io/sm_fardin/">Portfolio</a>
+      <a href="https://github.com/Fardin6490">GitHub</a>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="about">
+    <img src="photos/01-c8a5b091f054.jpeg" alt="Portrait of SM Fardin leaning on a balcony railing, smiling at the camera" class="about-photo">
+    <div>
+      <h2>About</h2>
+      <p>I'm SM Fardin, a CSE student at United International University in Dhaka. I shoot as Nomad Shutters — mostly portraits and places. Photography, a bit more than videography, is how I keep what I see.</p>
+      <p class="motto">“Beyond the surface lies a world waiting to be explored.”</p>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <h2>From the field</h2>
+    <p class="hint">Click any photo to see it larger.</p>
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button data-filter="all" class="active" aria-pressed="true">All</button>
+      <button data-filter="team" aria-pressed="false">Team</button>
+      <button data-filter="event" aria-pressed="false">Event</button>
+      <button data-filter="work" aria-pressed="false">Work</button>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure data-cat="work">
+        <img src="photos/02-4d3f6f58dffd.jpeg" alt="AgroVision poster with a green robot and the words AGRO VISION" loading="lazy">
+        <figcaption><strong>AgroVision poster</strong><span>NASA Space Apps Challenge 2024 — our team project, The Astros</span></figcaption>
+      </figure>
+      <figure data-cat="team">
+        <img src="photos/03-73ee1539ac21.jpeg" alt="The Astros at the NASA Space Apps Challenge Bangladesh 2024" loading="lazy">
+        <figcaption><strong>The Astros</strong><span>NASA Space Apps Challenge Bangladesh 2024</span></figcaption>
+      </figure>
+      <figure data-cat="team">
+        <img src="photos/04-e9504bd1739d.jpeg" alt="The Astros working at the NASA Space Apps Challenge" loading="lazy">
+        <figcaption><strong>At work</strong><span>The Astros during the hackathon</span></figcaption>
+      </figure>
+      <figure data-cat="event">
+        <img src="photos/05-cab1d624150d.jpeg" alt="NASA Space Apps Challenge Bangladesh 2024 banner" loading="lazy">
+        <figcaption><strong>The banner</strong><span>NASA Space Apps Challenge Bangladesh 2024, 4–5 Oct 2024</span></figcaption>
+      </figure>
+      <figure data-cat="event">
+        <img src="photos/06-7712f7fd8975.jpeg" alt="NASA Space Apps Challenge Global Nominee 2024 list" loading="lazy">
+        <figcaption><strong>Global Nominee list</strong><span>The Astros listed among the 2024 Global Nominees</span></figcaption>
+      </figure>
+      <figure data-cat="event">
+        <img src="photos/07-ed61ab2f8c30.jpeg" alt="The Astros — 2024 Global Nominee" loading="lazy">
+        <figcaption><strong>Global Nominee</strong><span>AgroVision, top ~1% of 10,000+ projects</span></figcaption>
+      </figure>
+      <figure data-cat="team">
+        <img src="photos/08-727f29f40760.jpeg" alt="The Astros at the Meet &amp; Greet" loading="lazy">
+        <figcaption><strong>Meet &amp; Greet</strong><span>The Astros after the challenge</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="more">
+    <h2>More photography</h2>
+    <p>New work goes up on Instagram first: <a href="https://www.instagram.com/nomadshutters_me">@nomadshutters_me</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Nomad Shutters — SM Fardin, Dhaka, Bangladesh · <a href="mailto:fardinsm137@gmail.com">fardinsm137@gmail.com</a></p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button id="lightbox-close" aria-label="Close">×</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
